@@ -4,15 +4,15 @@ This application uses the dog api (https://docs.thedogapi.com/) to provide pictu
 
 
 # EXAMPLE QUERIES
-Search: Husky
-Results: 
-Alaskan Husky
-Siberian Husky
+Search: Husky  
+Results:  
+Alaskan Husky  
+Siberian Husky  
 
-Search: Australian
-Results:
-Australian Cattle Dog
-Australian Kelpie
-Australian Shepherd
-Australian Terrier
+Search: Australian  
+Results:  
+Australian Cattle Dog  
+Australian Kelpie  
+Australian Shepherd  
+Australian Terrier  
 
